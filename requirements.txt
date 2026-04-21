@@ -1,0 +1,15 @@
+# requirements.txt
+streamlit>=1.31.1
+scikit-learn>=1.6.1
+pandas>=2.2.0
+numpy>=1.26.0
+streamlit_lottie>=0.0.5
+plotly>=5.0.0
+
+
+
+## how to run the code 
+#python -m venv venv
+#venv\Scripts\activate
+#streamlit run app.py
+
